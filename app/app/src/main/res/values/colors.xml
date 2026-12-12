@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="paper">#FBF4E4</color>
+    <color name="card">#FFFDF6</color>
+    <color name="tomato">#B5452A</color>
+    <color name="tomato_dark">#8A3220</color>
+    <color name="basil">#5E7A3A</color>
+    <color name="mustard">#D9A441</color>
+    <color name="ink">#3A2B22</color>
+    <color name="ink_soft">#7A6656</color>
+    <color name="rule">#CFE0EA</color>
+    <color name="margin_red">#E58C7A</color>
+    <color name="white">#FFFFFF</color>
+</resources>
